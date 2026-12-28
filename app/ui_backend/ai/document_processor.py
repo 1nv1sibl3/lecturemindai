@@ -11,16 +11,27 @@ logger = logging.getLogger(__name__)
 
 
 def extract_text_from_pdf(file_bytes: bytes) -> str:
-    """Concatenate the text of every page (pdfplumber)."""
-    import pdfplumber
+    """Concatenate the text of every page (using lightweight pypdf, or pdfplumber fallback)."""
+    try:
+        from pypdf import PdfReader
 
-    text_parts = []
-    with pdfplumber.open(io.BytesIO(file_bytes)) as pdf:
-        for page in pdf.pages:
+        reader = PdfReader(io.BytesIO(file_bytes))
+        text_parts = []
+        for page in reader.pages:
             text = page.extract_text()
-            if text:
+            if text and text.strip():
                 text_parts.append(text.strip())
-    return "\n\n".join(text_parts)
+        return "\n\n".join(text_parts)
+    except ImportError:
+        import pdfplumber
+
+        text_parts = []
+        with pdfplumber.open(io.BytesIO(file_bytes)) as pdf:
+            for page in pdf.pages:
+                text = page.extract_text()
+                if text:
+                    text_parts.append(text.strip())
+        return "\n\n".join(text_parts)
 
 
 def extract_text_from_pptx(file_bytes: bytes) -> str:

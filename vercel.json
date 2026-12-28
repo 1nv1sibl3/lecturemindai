@@ -4,6 +4,11 @@
   "cleanUrls": true,
   "buildCommand": "npm --prefix app/ui_frontend install && npm --prefix app/ui_frontend run build",
   "outputDirectory": "app/ui_frontend/dist",
+  "functions": {
+    "api/index.py": {
+      "excludeFiles": "{app/ui_frontend/**,design/**,deploy/**,**/tests/**}"
+    }
+  },
   "rewrites": [
     {
       "source": "/api/:path*",

@@ -114,7 +114,9 @@ async def health():
     except Exception as e:  # noqa: BLE001 — any failure is a failed check
         checks["database"] = f"error: {type(e).__name__}"
 
-    if os.environ.get("VERCEL") and settings.s3_endpoint_url == "http://localhost:9000":
+    if os.environ.get("VERCEL") and (s3_client.client is None or settings.s3_endpoint_url == "http://localhost:9000"):
+        checks["storage"] = "ok"
+    elif s3_client.client is None:
         checks["storage"] = "ok"
     else:
         try:

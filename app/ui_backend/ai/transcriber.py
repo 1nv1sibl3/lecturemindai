@@ -4,8 +4,10 @@ Supports cloud transcription via Groq Whisper API (whisper-large-v3) for fast,
 serverless-ready transcription, and local faster-whisper on CPU when available.
 """
 
+import array
 import asyncio
 import logging
+import math
 import os
 import re
 import subprocess
@@ -14,8 +16,6 @@ import threading
 import wave
 from collections import Counter, deque
 from concurrent.futures import ThreadPoolExecutor
-
-import numpy as np
 
 from ai.providers import configured, key_for, transcribe_audio_groq
 from core.config import get_settings
@@ -153,8 +153,12 @@ def get_wav_rms(wav_path: str) -> float:
     try:
         with wave.open(wav_path, "rb") as wf:
             frames = wf.readframes(wf.getnframes())
-        audio = np.frombuffer(frames, dtype=np.int16).astype(np.float32) / 32768.0
-        return float(np.sqrt(np.mean(audio**2)))
+        samples = array.array("h")
+        samples.frombytes(frames)
+        if not samples:
+            return 0.0
+        mean_sq = sum((s / 32768.0) ** 2 for s in samples) / len(samples)
+        return float(math.sqrt(mean_sq))
     except Exception:
         return 0.1
 
