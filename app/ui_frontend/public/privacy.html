@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — LectureMind AI</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/pages.css">
+</head>
+<body>
+<main>
+  <div class="card">
+    <div class="brand">
+      <img src="/favicon.svg" alt="LectureMind AI" style="width: 44px; height: 44px; border-radius: 10px;">
+      <div><strong>LectureMind AI</strong><span>AI-Powered Academic Intelligence & Study Platform</span></div>
+    </div>
+    <h1>Privacy & Data Security Policy</h1>
+    <p class="sub">Effective Academic Year 2026</p>
+
+    <p>LectureMind AI is designed as a secure, privacy-first academic study platform. This policy outlines how user data, audio recordings, lecture materials, and AI interactions are processed, protected, and managed.</p>
+
+    <h2>1. User Authentication & Strict Multi-Tenant Isolation</h2>
+    <ul>
+      <li><strong>Account Credentials:</strong> User accounts are secured using cryptographically salted password hashing (PBKDF2/SHA-256). Passwords are never stored in plaintext.</li>
+      <li><strong>Session Security:</strong> Sessions are authenticated via cryptographically signed tokens with secure, HTTP-only cookie policies to guard against CSRF and XSS attacks.</li>
+      <li><strong>Tenant Isolation:</strong> Every student has an isolated data boundary. All database queries enforce strict user ownership: users can only view, edit, search, and export their own lectures, transcripts, AI conversations, and study materials.</li>
+    </ul>
+
+    <h2>2. Speech & Lecture Data Processing</h2>
+    <ul>
+      <li><strong>Live Audio & Uploads:</strong> Audio captured through microphone recording, pre-recorded audio files (MP3, WAV, M4A, WebM), and YouTube imports are processed exclusively for speech-to-text transcription and structured note synthesis.</li>
+      <li><strong>Multilingual Speech Translation:</strong> Speech spoken in Hindi, Marathi, Hinglish, or other languages is translated directly into fluent academic English for notes and study aids.</li>
+      <li><strong>Slide & Context Documents:</strong> Attached PDF/PPTX lecture slides are analyzed solely to provide visual and theoretical context for lecture notes and AI Q&A.</li>
+    </ul>
+
+    <h2>3. Artificial Intelligence & API Key Protection</h2>
+    <p>LectureMind AI strictly integrates two enterprise AI providers:</p>
+    <ul>
+      <li><strong>Google Gemini API (Primary):</strong> Used for high-context multimodal reasoning, vision slide analysis, exhaustive academic note generation, and study material synthesis.</li>
+      <li><strong>Groq API (Alternative):</strong> Used for ultra-fast Whisper speech-to-text transcription and high-throughput inference.</li>
+    </ul>
+    <p><strong>Zero Frontend Exposure:</strong> All AI interactions are orchestrated entirely on the secure backend. API keys and service credentials are never exposed, sent, or leaked to client browsers.</p>
+
+    <h2>4. Data Ownership, Exports & Deletion</h2>
+    <ul>
+      <li><strong>Data Portability:</strong> Students can export their complete lecture notes as formatted PDF documents, Word files, or Markdown at any time.</li>
+      <li><strong>Permanent Deletion:</strong> Deleting a lecture from the workspace or My Lectures immediately removes all associated transcripts, notes versions, study cards, and chat history.</li>
+    </ul>
+
+    <h2>5. Contact & Institutional Deployment</h2>
+    <p>For questions regarding security controls, self-hosting, or university deployments, consult the project documentation or system administrator.</p>
+
+    <p style="margin-top: 32px;"><a href="/" class="btn-primary" style="display: inline-block; padding: 10px 20px; text-decoration: none; border-radius: 8px; font-weight: 600;">← Return to LectureMind AI</a></p>
+  </div>
+</main>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="LectureMind AI logo">
+  <defs>
+    <linearGradient id="lmGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="50%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="512" height="512" rx="128" fill="#0d0d0f"/>
+  <rect width="504" height="504" x="4" y="4" rx="124" fill="none" stroke="url(#lmGradient)" stroke-width="8" opacity="0.8"/>
+
+  <!-- Glowing Neural Mind / Soundwave Motif -->
+  <g transform="translate(96, 96)" filter="url(#glow)">
+    <!-- Central Brain & Sparkle Nodes -->
+    <path d="M160 32 C115 32 80 67 80 112 C80 128 85 143 94 156 C62 169 40 200 40 236 C40 278 72 313 114 319 C126 348 155 368 190 368 C225 368 254 348 266 319 C308 313 340 278 340 236 C340 200 318 169 286 156 C295 143 300 128 300 112 C300 67 265 32 220 32 C206 32 193 36 182 43 C175 36 168 32 160 32 Z"
+          fill="none" stroke="url(#lmGradient)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Academic Sparkle Star -->
+    <path d="M160 100 L172 136 L208 148 L172 160 L160 196 L148 160 L112 148 L148 136 Z"
+          fill="url(#lmGradient)"/>
+
+    <!-- Audio Frequency Waves -->
+    <line x1="100" y1="240" x2="100" y2="280" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+    <line x1="130" y1="220" x2="130" y2="300" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+    <line x1="160" y1="200" x2="160" y2="320" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+    <line x1="190" y1="220" x2="190" y2="300" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+    <line x1="220" y1="240" x2="220" y2="280" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+  </g>
+</svg>

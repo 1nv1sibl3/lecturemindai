@@ -1,0 +1,16 @@
+{
+  "id": "/",
+  "name": "LectureMind AI",
+  "short_name": "LectureMind",
+  "description": "AI-Powered Lecture Transcription, Notes Generation and Study Platform.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "en",
+  "theme_color": "#0d0d0f",
+  "background_color": "#0d0d0f",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "512x512", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

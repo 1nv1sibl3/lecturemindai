@@ -1,0 +1,21 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "cleanUrls": true,
+  "buildCommand": "npm --prefix app/ui_frontend install && npm --prefix app/ui_frontend run build",
+  "outputDirectory": "app/ui_frontend/dist",
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "/api/index.py"
+    },
+    {
+      "source": "/health",
+      "destination": "/api/index.py"
+    },
+    {
+      "source": "/reset-password",
+      "destination": "/index.html"
+    }
+  ]
+}

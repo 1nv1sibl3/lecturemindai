@@ -1,0 +1,48 @@
+# Secrets — .env holds live API keys and DB URLs, never commit it
+.env
+**/.env
+!.env.example
+!**/.env.example
+
+# Databases & runtime state
+*.db
+*.sqlite
+*.sqlite3
+app/ui_backend/runtime_settings.json
+deploy/.env
+deploy/state/
+
+# Python
+venv/
+.venv/
+**/venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Node / frontend builds / Vercel
+node_modules/
+dist/
+build/
+.vercel/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Binaries & MinIO runtime data
+minio
+mc
+minio-data/
+**/.minio.sys/
+
+# Local scratch & design artifacts
+Untitled*.pdf
+**/Untitled*.pdf
+*.zip
+design/*.html
+!design/*.dc.html
+design/screenshots/raw/
+design/profile-README.md

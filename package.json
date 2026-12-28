@@ -1,0 +1,10 @@
+{
+  "name": "lecturemind-ai",
+  "version": "2.0.0",
+  "description": "LectureMind AI - AI-powered lecture transcription, notes generation, and study platform",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix app/ui_frontend install && npm --prefix app/ui_frontend run build",
+    "dev": "npm --prefix app/ui_frontend run dev"
+  }
+}

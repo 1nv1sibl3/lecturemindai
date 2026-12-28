@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>User Guide — LectureMind AI</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/pages.css">
+</head>
+<body>
+<main>
+  <div class="card">
+    <div class="brand">
+      <img src="/favicon.svg" alt="LectureMind AI" style="width: 44px; height: 44px; border-radius: 10px;">
+      <div><strong>LectureMind AI</strong><span>AI-Powered Lecture Transcription, Notes & Study Suite</span></div>
+    </div>
+    <h1>Platform User Guide</h1>
+    <p class="sub">Comprehensive guide to recording lectures, generating academic notes, practicing quizzes, and mastering course material.</p>
+
+    <ol class="toc">
+      <li><a href="#overview">Platform Overview & Dashboard</a></li>
+      <li><a href="#capture">3 Ways to Capture Lectures</a></li>
+      <li><a href="#multilingual">Multilingual Speech & Auto-Translation</a></li>
+      <li><a href="#formats">Academic Note Formats</a></li>
+      <li><a href="#study">Interactive Study Suite (Flashcards & Quizzes)</a></li>
+      <li><a href="#chat">Context-Aware AI Lecture Chat</a></li>
+      <li><a href="#math">LaTeX Mathematical Equations</a></li>
+      <li><a href="#export">PDF & Word Document Exports</a></li>
+      <li><a href="#settings">AI Provider Configuration</a></li>
+    </ol>
+
+    <h2 id="overview">1. Platform Overview & Dashboard</h2>
+    <p>LectureMind AI transforms spoken lectures into structured, publication-grade academic study materials. The application provides an intuitive SaaS workspace with:</p>
+    <ul>
+      <li><strong>Dashboard:</strong> Quick actions, recent lecture library, study progress, and usage stats.</li>
+      <li><strong>My Lectures:</strong> Searchable archive of all your past lectures, timestamps, and study sets.</li>
+      <li><strong>Global AI Chat:</strong> Ask questions across your entire knowledge base or focus on a specific lecture.</li>
+      <li><strong>Lecture Workspace:</strong> Split-pane environment with Live Notes, Study Suite, Transcript, Chat, and Slide attachments.</li>
+    </ul>
+
+    <h2 id="capture">2. Three Ways to Capture Lectures</h2>
+    <p>Click the <strong>"+ New Lecture"</strong> button in the sidebar or Dashboard to choose your input method:</p>
+    <ul>
+      <li><strong>🎙️ Live Microphone / Tab Recording:</strong> Record class in real-time. Toggle tab audio to capture Zoom, Google Meet, or YouTube video audio playing in another browser tab.</li>
+      <li><strong>📁 Audio File Upload:</strong> Upload recorded MP3, WAV, M4A, or WebM lecture audio files directly. Cloud Whisper and Gemini multimodal models transcribe and synthesize notes automatically.</li>
+      <li><strong>📺 YouTube Import:</strong> Paste any YouTube lecture or seminar link. LectureMind AI automatically extracts the transcript and generates structured academic notes.</li>
+    </ul>
+
+    <h2 id="multilingual">3. Multilingual Speech & Auto-Translation</h2>
+    <p>Lecturers frequently explain technical concepts in native languages like Hindi, Marathi, Hinglish, or Spanish. LectureMind AI automatically detects non-English speech and translates all notes, technical definitions, review questions, and flashcards into clear, professional English.</p>
+
+    <h2 id="formats">4. Academic Note Formats</h2>
+    <p>You can configure or regenerate notes into 4 standardized academic styles:</p>
+    <ul>
+      <li><strong>Detailed (Recommended):</strong> Full chapter-length textbook study notes with derivations, step-by-step problem walkthroughs, key term indices, and exam pointers.</li>
+      <li><strong>Cornell Notes:</strong> Memory cues in the left column, thorough lecture notes in the main section, and an overarching synthesis summary.</li>
+      <li><strong>Academic (Standard):</strong> Executive summaries, conceptual breakdowns, definitions, and action items.</li>
+      <li><strong>Executive Brief:</strong> High-impact takeaways, core decisions, and next steps for presentations.</li>
+    </ul>
+
+    <h2 id="study">5. Interactive Study Suite (Flashcards & Quizzes)</h2>
+    <p>Switch to the <strong>Study Suite</strong> tab in any lecture workspace:</p>
+    <ul>
+      <li><strong>Concept Flashcards:</strong> Flip through terms and definitions with memory trigger hints. Includes shuffle and navigation controls.</li>
+      <li><strong>Interactive Quizzes:</strong> Instant self-assessment tests with automated scoring, correct answer reveals, and detailed explanations.</li>
+      <li><strong>MCQ Question Bank:</strong> Review comprehensive multiple-choice question sets formatted for university exam prep.</li>
+    </ul>
+
+    <h2 id="chat">6. Context-Aware AI Lecture Chat</h2>
+    <p>Ask specific questions about any topic mentioned in the lecture. The AI uses the lecture's exact transcript, generated notes, and uploaded slides (PDF/PPT) as context. You can also paste screenshots (Ctrl/Cmd+V) of difficult diagrams for vision analysis.</p>
+
+    <h2 id="math">7. LaTeX Mathematical Equations</h2>
+    <p>Mathematics, physics, and engineering notation are automatically rendered into crisp KaTeX formulas (supporting inline <code>$...$</code> and display <code>$$...$$</code> equations) across all notes, flashcards, and quizzes.</p>
+
+    <h2 id="export">8. PDF & Word Document Exports</h2>
+    <p>Click the <strong>PDF</strong> button in the workspace header or lecture cards to instantly download a professionally formatted lecture study report containing your notes, Q&amp;A history, and timestamped transcript.</p>
+
+    <h2 id="settings">9. AI Provider Configuration</h2>
+    <p>Open <strong>Settings</strong> from the sidebar to configure your API keys:</p>
+    <ul>
+      <li><strong>Google Gemini API:</strong> Get your key at <code>aistudio.google.com</code>. Recommended model: <code>gemini-3.5-flash</code>.</li>
+      <li><strong>Groq API:</strong> Get your key at <code>console.groq.com</code>. Recommended model: <code>llama-3.3-70b-versatile</code> for text and <code>whisper-large-v3</code> for cloud STT.</li>
+    </ul>
+
+    <p style="margin-top: 32px;"><a href="/" class="btn-primary" style="display: inline-block; padding: 10px 20px; text-decoration: none; border-radius: 8px; font-weight: 600;">← Back to LectureMind AI Workspace</a></p>
+  </div>
+</main>
+</body>
+</html>

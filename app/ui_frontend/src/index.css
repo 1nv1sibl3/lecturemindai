@@ -1,0 +1,185 @@
+/* ── Design tokens ─────────────────────────────────────────────────────────
+   LectureMind AI modern OpenAI-inspired black/greyish aesthetic.
+   Crisp, neutral surfaces with high-contrast typography and subtle borders. */
+
+:root {
+  --brand-navy: #18181b;
+  --brand-blue: #09090b;
+  --brand-cyan: #10a37f;
+  --brand-teal: #10a37f;
+
+  --bg: #f7f7f8;
+  --surface: #ffffff;
+  --surface-2: #ececf1;
+  --border: #e3e3e8;
+  --border-strong: #c4c4cc;
+  --text: #0d0d0d;
+  --muted: #565869;
+  --faint: #8e8ea0;
+
+  --primary: #0d0d0d;
+  --primary-hover: #202123;
+  --primary-ink: #ffffff;
+  --primary-tint: rgba(0, 0, 0, 0.06);
+  --accent-ink: #0d0d0d;
+  --teal-ink: #10a37f;
+  --teal-tint: rgba(16, 163, 127, 0.12);
+  --cyan-ink: #10a37f;
+  --cyan-tint: rgba(16, 163, 127, 0.1);
+  --danger: #ef4444;
+  --danger-tint: rgba(239, 68, 68, 0.1);
+  --warning: #f59e0b;
+  --warning-tint: rgba(245, 158, 11, 0.1);
+
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.05), 0 6px 18px rgba(0, 0, 0, 0.03);
+  --shadow-lg: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --backdrop: rgba(0, 0, 0, 0.55);
+
+  --radius-sm: 6px;
+  --radius: 8px;
+  --radius-lg: 12px;
+  --control-h: 36px;
+
+  color-scheme: light;
+  font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--text);
+  background-color: var(--bg);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root[data-theme="dark"] {
+  --bg: #0d0d0f;
+  --surface: #18181b;
+  --surface-2: #222226;
+  --border: #27272a;
+  --border-strong: #3f3f46;
+  --text: #f4f4f5;
+  --muted: #a1a1aa;
+  --faint: #71717a;
+
+  --primary: #ffffff;
+  --primary-hover: #e4e4e7;
+  --primary-ink: #09090b;
+  --primary-tint: rgba(255, 255, 255, 0.08);
+  --accent-ink: #ffffff;
+  --teal-ink: #10a37f;
+  --teal-tint: rgba(16, 163, 127, 0.16);
+  --cyan-ink: #10a37f;
+  --cyan-tint: rgba(16, 163, 127, 0.14);
+  --danger: #ef4444;
+  --danger-tint: rgba(239, 68, 68, 0.16);
+  --warning: #f59e0b;
+  --warning-tint: rgba(245, 158, 11, 0.16);
+
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.6), 0 8px 24px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 24px 64px rgba(0, 0, 0, 0.75);
+  --backdrop: rgba(0, 0, 0, 0.75);
+
+  color-scheme: dark;
+}
+
+
+/* ── Base ───────────────────────────────────────────────────────────────── */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1, h2, h3 {
+  margin: 0;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+button {
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: var(--radius);
+  border: 1px solid transparent;
+  padding: 0 14px;
+  height: var(--control-h);
+  color: inherit;
+  background: transparent;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--text);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  height: var(--control-h);
+  padding: 0 12px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--faint);
+}
+
+input:disabled,
+select:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+textarea {
+  height: auto;
+  padding: 10px 12px;
+  resize: none;
+}
+
+code, pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+/* Phones: 44px hit targets, and 16px inputs so iOS Safari does not zoom on focus. */
+@media (max-width: 600px) {
+  :root {
+    --control-h: 44px;
+  }
+
+  input,
+  select,
+  textarea {
+    font-size: 16px;
+  }
+}
